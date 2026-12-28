@@ -1,0 +1,21 @@
+id = "kotost_firstperson"
+kind = "native-mod"
+name = "Kotost First Person"
+summary = "Adjust held item poses in first person, including a lower grip for heavy tools."
+description = "Client only. This edition adjusts held items and transitions into and out of using them. Maps, bows, shields, tridents, spyglasses and active swings keep their normal poses. The archived full-body renderer is not included. Toggle the grip in mod settings."
+authors = ["Kotost Games"]
+owners = ["Leks2000"]
+owner_ids = [107043945]
+license = "GPL-3.0-or-later"
+source = "https://github.com/Leks2000/kotost-fieldwork/tree/f4690db5c1a8fdedd0ef8f91ad54eb89186ed854/kotost_firstperson"
+icon = "icons/kotost_firstperson.png"
+categories = ["utility"]
+tags = ["camera", "items"]
+
+[[versions]]
+version = "0.2.1"
+published = "2026-12-29"
+game = "26.3"
+file = "kotost_firstperson-0.2.1.hmod"
+sha256 = "83d3ddb34535faf95c57c67e42da28bd0d9c107634adca4dbe1e67b7e124e50c"
+changelog = "Port the held-item grip to the native SDK and smooth the active hand pose."
